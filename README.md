@@ -137,6 +137,6 @@ Open `http://localhost:5173/` in your browser.
 
 ## Contributors
 
-- **Naren S K** — [GitHub (@NarenSK)](https://github.com/NarenSK)
 - **Srinidhi Vishal Chejarla** — [GitHub (@SRINIDHI-VISHAL1493)](https://github.com/SRINIDHI-VISHAL1493)
+- **Naren S K** — [GitHub (@NarenSK)](https://github.com/NarenSK)
 
